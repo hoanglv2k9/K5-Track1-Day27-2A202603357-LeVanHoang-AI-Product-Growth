@@ -52,3 +52,13 @@ Nguồn số ngành của O1: https://www.revenuecat.com/state-of-subscription-a
 
 - Xanh: mục tiêu công ty trong Khối 1, 420.000 ÷ 70.000 = 6 tháng
 - Đỏ: thời gian khách ở lại khi đạt mục tiêu = 1.260.000 ÷ 71.000 ≈ 17,7 tháng
+
+## Giới hạn đã biết
+
+Thêm sau khi tô màu. Không đổi số nào ở bảng trên.
+
+- **G1 và L1 có thể lỏng.** Hai ngưỡng này dùng chi phí AI 28.000đ của người trả tiền. Nếu tính cả người miễn phí như O3 (≈ 64.885đ), lãi gộp mỗi người trả tiền còn 34.115đ: G1 xanh ≤ 2,7%, đỏ > 8,1%/tháng; L1 xanh ≤ 0,6%, đỏ > 1,9%/tuần. Theo mức này Đợt 1 (2,7%) và Đợt 2 (3,0%) cũng đỏ. Giữ số đã commit để không sửa ngưỡng sau khi thấy số; đưa ra họp cổng ngày 30.
+- **L1 là chỉ số thay thế.** L1 đo mọi người dùng của một đợt, còn G1 chỉ đo người trả tiền.
+- **Độ trễ ở cột `predicts` là giả thuyết.** Chưa có dữ liệu chứng minh; kiểm lại khi có hai số G1 (01/03/2027).
+- **Đối chiếu ngành, không dùng làm ngưỡng.** RevenueCat State of Subscription Apps 2026 (kiểm tra 14/12/2026): app AI gói tháng còn 6,1% người đăng ký sau 12 tháng, xấp xỉ rời bỏ 20,8%/tháng nếu coi là đều, tệ hơn mức đỏ của G1. Ngưỡng G1 là mục tiêu suy từ CAC 420.000đ, không phải mức điển hình của ngành.
+- **O1 nhạy với nhóm so sánh.** Riêng nhóm Business (gộp cả app bắt trả tiền trước) có nhóm 25% đầu từ 5,0%; so với mốc đó thì 5,1% chỉ vừa qua.

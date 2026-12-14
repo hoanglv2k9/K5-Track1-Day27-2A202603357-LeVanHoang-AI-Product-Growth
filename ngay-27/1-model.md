@@ -15,8 +15,6 @@
 
 Đóng vai người vận hành Keeply. Nơi lưu số là giả định theo tình huống của đề.
 
-<!-- CẦN HOÀNG LÀM: đối chiếu với slide "Bộ chỉ số B2C" trong deck Day 27 rồi thêm chỉ số còn thiếu. Bảng này lập khi chưa có deck. -->
-
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
 | Đường giữ chân theo đợt (W0–W7) | Đo được hôm nay | Bảng sự kiện của app: sự kiện "ghi xong biên bản" theo tuần |

@@ -4,7 +4,8 @@ Ngưỡng lấy từ `3-thresholds.md`. Luật 1, 2, 4, 5 chạy ở mức đỏ
 
 ## Luật 1 · L1 ⏹
 - NẾU: L1 > 4,2%/tuần
-- TRONG: 2 tuần liên tiếp của cùng một đợt (W4→W5 và W5→W6)
+- TRONG: 2 tuần liên tiếp của cùng một đợt: W4→W5 và W5→W6 đều rơi trên 4,2%
+- VÀ: đợt có ít nhất 300 người ở W0 (xác nhận số thật trước khi bấm dừng)
 - THÌ: Đóng băng ngân sách của nguồn quảng cáo mang đợt đó về ngay thứ Hai, rồi gọi 10 người đã bỏ ở W4–W6 để hỏi lần cuối họ họp mà không ghi là vì sao
 - KHÔNG THÌ: Không đổ thêm quảng cáo để bù số người đã mất, kể cả khi lượng đăng ký đang tăng
 
@@ -37,12 +38,13 @@ Ngưỡng lấy từ `3-thresholds.md`. Luật 1, 2, 4, 5 chạy ở mức đỏ
 
 ## Guardrail
 
-- Khi cắt chi phí người miễn phí để kéo O3 xuống, O1 không được xuống dưới 4,5%; xuống dưới thì thay đổi đó không tính là thắng và phải trả lại 3 cuộc họp mỗi tháng.
-- Khi tăng quảng cáo để có thêm đăng ký, L1 của đợt mới không được vượt 4,2%/tuần; vượt thì số đăng ký tăng thêm không tính là tăng trưởng.
+- Khi cắt chi phí người miễn phí để kéo O3 xuống, O1 không được xuống dưới 4,5% (mốc xanh của O1); xuống dưới thì thay đổi đó không tính là thắng và phải trả lại 3 cuộc họp mỗi tháng.
+- Khi tăng quảng cáo để có thêm đăng ký, L1 của đợt mới không được vượt 4,2%/tuần (mốc đỏ của L1); vượt thì số đăng ký tăng thêm không tính là tăng trưởng.
 
 ## Vì sao cửa sổ và cỡ mẫu như vậy
 
 - Luật 1 chỉ chờ 2 tuần vì dừng quảng cáo đảo ngược được trong một ngày, còn chờ thêm thì mỗi khách mới tốn 420.000đ. Trước khi bấm dừng, PM kiểm tra đợt đó có rơi vào tuần nghỉ lễ không.
+- Luật 1 cần đợt ≥ 300 người: ở mức rơi 4,2%/tuần là khoảng 13 người mỗi tuần, để vài người nghỉ phép không làm đổi màu.
 - Luật 2 cần 30 người để một, hai tài khoản bất thường không kéo lệch cả nhóm.
 - Luật 4 cần 300 người: ở mức 16,9% là khoảng 51 người rời đi, đủ để không phải nhiễu do vài người.
 - Luật 5 cần 1.000 tài khoản: ở mức 2,1% là 21 người trả tiền; ít hơn nữa thì lệch vài người đã đổi màu.

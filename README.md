@@ -115,5 +115,5 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
 - Đèn bật trước: L1 · Độ rơi mỗi tuần của đường giữ chân sau W4, đang 19,4%/tuần ở đợt mới nhất, ĐỎ (ngưỡng đỏ là trên 4,2%).
-- Luật chạy đầu tiên: Luật 1, vì Đợt 3 rơi 20% rồi 18,8% trong 2 tuần liên tiếp, vượt ngưỡng 4,2%/tuần; thứ Hai tôi đóng băng ngân sách nguồn quảng cáo mang đợt này về.
+- Luật chạy đầu tiên: Luật 1, vì Đợt 3 rơi 20% rồi 18,8% trong 2 tuần liên tiếp, vượt ngưỡng 4,2%/tuần; thứ Hai tôi xác nhận đợt có ≥ 300 người rồi đóng băng ngân sách nguồn quảng cáo mang đợt này về.
 - Tôi sẽ KHÔNG: đổ thêm quảng cáo để bù số người đã mất, dù tháng này có 12.000 đăng ký mới.
